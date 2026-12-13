@@ -1,5 +1,7 @@
 # 微信表情包工具箱 · wechat-sticker-kit
 
+[简体中文](README.md) · [English](README.en.md)
+
 一张角色图，做出一整套能过检、能投稿的微信动态表情包。
 **全程零 API Key**：出图用 ChatGPT / 豆包 / Gemini 网页版，剩下的交给脚本。
 
