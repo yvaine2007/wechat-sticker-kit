@@ -8,6 +8,10 @@
 > 这个仓库解决的不是「怎么画」，而是「画完之后那一堆麻烦事」：
 > 4×4 精灵图怎么切、循环为什么跳、GIF 怎么压到 500KB 以内、封面和图标为什么被打回、第二套为什么和第一套撞脸。
 
+![本橘今天很忙 · 8 张微信动态表情](docs/showcase.gif)
+
+<sub>上面这套《本橘今天很忙》是作者本人作品，已通过微信表情开放平台审核。8 张 240×240 动图，全部由本仓库的 `build` 从 4×4 精灵图生成，`check` 的 FAIL 为 0。</sub>
+
 ---
 
 ## 它做什么
@@ -136,6 +140,10 @@ wechat-sticker-kit/
 │   └── bounce.example.json
 ├── tests/
 │   └── make_demo.py      合成素材自测
+├── docs/
+│   └── showcase.gif      README 展示图
+├── .github/workflows/
+│   └── self-test.yml     三个系统 × 两个 Python 版本的 CI
 └── SKILL.md              给 Agent 用的入口
 ```
 

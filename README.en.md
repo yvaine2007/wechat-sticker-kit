@@ -11,6 +11,10 @@ ChatGPT / Doubao / Gemini, and the scripts handle everything after that.
 > drawings exist: slicing a 4×4 sprite sheet, why the loop jumps, squeezing a GIF
 > under 500 KB, why the cover image got rejected, and why set #2 collides with set #1.
 
+![本橘今天很忙 — eight animated WeChat stickers](docs/showcase.gif)
+
+<sub>*本橘今天很忙* is the author's own set, approved by the WeChat sticker platform. All eight 240×240 GIFs were produced by this repo's `build` from 4×4 sprite sheets, with zero `check` failures.</sub>
+
 ---
 
 ## What it does
@@ -142,6 +146,10 @@ wechat-sticker-kit/
 │   └── bounce.example.json
 ├── tests/
 │   └── make_demo.py     synthetic self-test
+├── docs/
+│   └── showcase.gif     the preview image used above
+├── .github/workflows/
+│   └── self-test.yml    CI: 3 OSes × 2 Python versions
 └── SKILL.md             agent entry point             (Chinese)
 ```
 
