@@ -62,6 +62,8 @@ Paste each block into **ChatGPT / Doubao / Gemini**, attach `character.png`, the
 
 Which platform to use for what, and free-tier limits, are in
 [`references/prompts.md`](references/prompts.md) (Chinese).
+Measured limits: ChatGPT free caps out at **3 images a day** — a hard ceiling —
+while Doubao and Gemini each handled **12 a day** without complaint.
 
 ### 3. Clean and fix the loop
 

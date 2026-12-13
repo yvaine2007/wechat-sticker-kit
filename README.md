@@ -58,6 +58,7 @@ python scripts/sticker.py prompts my_pack --breakdown
 - 横幅/赞赏图存成 `banner.png`、`reward_guide.png`、`reward_thanks.png`
 
 平台分工和每日额度见 [`references/prompts.md`](references/prompts.md)。
+实测额度：ChatGPT 免费版 **3 张/天**（硬顶），豆包、Gemini 各 **12 张/天** 无压力。
 
 ### 3. 清洗 + 修循环
 
