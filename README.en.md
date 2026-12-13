@@ -2,6 +2,8 @@
 
 English · [简体中文](README.md)
 
+[![self-test](https://github.com/yvaine2007/wechat-sticker-kit/actions/workflows/self-test.yml/badge.svg)](https://github.com/yvaine2007/wechat-sticker-kit/actions/workflows/self-test.yml)
+
 Turn one character illustration into a full set of animated WeChat stickers
 that passes the platform's checks and is ready to submit.
 **No API key anywhere**: you generate the images in the free web UIs of
