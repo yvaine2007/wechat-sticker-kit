@@ -42,6 +42,8 @@ pip install -r requirements.txt
 python scripts/doctor.py          # environment self-check
 ```
 
+Requires Python 3.10+. CI runs the offline self-test on Windows / macOS / Linux across Python 3.10 and 3.13.
+
 ### 1. Create a pack
 
 ```bash

@@ -8,7 +8,7 @@
   3. build    切帧、合 GIF、出封面图标横幅、生成预览与上架文案
   4. check    按微信表情开放平台规范体检
 
-依赖 Python 3.9+ 和 Pillow。用法见 README.md。
+依赖 Python 3.10+ 和 Pillow。用法见 README.md。
 """
 import argparse
 import json

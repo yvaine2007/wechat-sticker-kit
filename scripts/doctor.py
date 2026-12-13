@@ -7,7 +7,7 @@
 import platform
 import sys
 
-MIN_PY = (3, 9)
+MIN_PY = (3, 10)
 OK = "✅"
 BAD = "❌"
 WARN = "⚠️ "

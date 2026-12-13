@@ -39,6 +39,8 @@ pip install -r requirements.txt
 python scripts/doctor.py          # 环境自检
 ```
 
+需要 Python 3.10+。CI 在 Windows / macOS / Linux × 3.10 / 3.13 上跑通离线自测。
+
 ### 1. 建一个表情包项目
 
 ```bash
