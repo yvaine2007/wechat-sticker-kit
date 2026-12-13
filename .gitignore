@@ -1,0 +1,36 @@
+# 自测产物
+demo_pack/
+
+# 表情包工作目录（含角色素材，通常不该公开）
+my_pack/
+*_pack/
+pack/
+
+# 角色图与原图
+character.png
+sheets/
+sheets_clean/
+sheets_orig/
+assets_raw/
+submit/
+review/
+预览.png
+预览.html
+上架文案.md
+交付给客户.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

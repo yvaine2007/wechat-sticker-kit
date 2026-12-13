@@ -1,0 +1,52 @@
+{
+  "name": "熊样上班",
+  "intro": "一只被迫上班的小熊，主打一个心不在焉：能拖就拖，能睡就睡。",
+  "copyright": "示例工作室",
+  "reward_line": "请小熊喝杯蜂蜜吧",
+  "character": "character.png",
+  "style": "thick clean dark outlines, flat colors",
+  "frame_ms": 120,
+  "background": "transparent",
+  "stickers": [
+    {
+      "word": "收到",
+      "caption": "收到",
+      "action": "ears perk up, eyes open bright, gives two crisp little nods, returns to neutral standing"
+    },
+    {
+      "word": "不想上班",
+      "caption": "不想上班",
+      "action": "shoulders slump, head droops forward, both paws hang loose, lets out a long sigh, slowly straightens back up"
+    },
+    {
+      "word": "摸鱼中",
+      "caption": "摸鱼中",
+      "action": "hunches down with back half turned, glances left then right twice, hugs a tiny honey jar to chest, returns to neutral sitting"
+    },
+    {
+      "word": "干饭中",
+      "caption": "干饭中",
+      "action": "leans forward over a bowl, cheeks puff out while chewing twice, wipes mouth with one paw, returns to neutral sitting"
+    },
+    {
+      "word": "困了",
+      "caption": "困了",
+      "action": "eyelids droop twice, head bobs down and catches itself, one big yawn, head settles to the side, returns to neutral sitting"
+    },
+    {
+      "word": "在忙",
+      "caption": "在忙",
+      "action": "props chin on both paws over an invisible desk, eyes half closed, one ear twitches, straightens up to neutral standing"
+    },
+    {
+      "word": "稍等",
+      "caption": "稍等",
+      "action": "raises one paw palm forward at shoulder height and holds it, head tilts, paw lowers back to neutral standing"
+    },
+    {
+      "word": "下班了",
+      "caption": "下班了",
+      "action": "both paws shoot up in a quick double bounce, tail flicks, body sways left then right, spins once, returns to neutral standing"
+    }
+  ]
+}
